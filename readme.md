@@ -65,7 +65,7 @@ Focused on clean architecture, practical solutions, and continuous learning.
 
 ### Databases
 <p>
-<img src="https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql">
+<img src="https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql">
 <img src="https://img.shields.io/badge/SQL-lightgrey?style=for-the-badge">
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase">
 </p>
