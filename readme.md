@@ -35,7 +35,7 @@ Focused on clean architecture, practical solutions, and continuous learning.
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech CSE (AI & ML) — BVRIT Hyderabad College of Engineering for Women (9.04 CGPA)
+- 🎓 B.Tech CSE (AI & ML) — BVRIT Hyderabad College of Engineering for Women (9.13 CGPA)
 - 💡 Interested in Software Development, AI Applications & Problem Solving
 - 📱 Built mobile, web and visualization projects using Flutter, Java & Python
 - 🧠 Strong foundations in DSA, OOP and system design
